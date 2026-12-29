@@ -1,0 +1,33 @@
+"variable","label","source","type","n_distinct","pct_missing"
+"age","Age","DEM roster","numeric",13,0
+"sex","Sex","DEM roster","categorical (2 levels)",2,0
+"edu_broad","Education level (broad)","EDU module","categorical (6 levels)",6,0
+"educ_level","Education level (detailed)","EDU module","numeric",5,0
+"marital","Marital status","DEM_07 (not asked at ages 5-9)","categorical (4 levels)",4,0
+"migrtn","Migration","DEM 1.2 Migration","numeric",2,0
+"training","Vocational training","EDU 2.1 Vocational training","numeric",3,0
+"rel","Religion","DEM_08","categorical (8 levels)",8,0
+"urb","Residence (urban/rural)","Sampling frame","categorical (2 levels)",2,0
+"div","Division","Sampling frame","categorical (8 levels)",8,0
+"hhsize","Household size","DEM roster","numeric",16,0
+"hhgsize","Household size group","Derived from household size","numeric",5,0
+"hh_emp_new_has","Employed household members","Derived from roster/work items","numeric",6,0
+"cls_head","Employment class of household head","Derived","categorical (6 levels)",6,0
+"edu_sex_head_all","Household head education/sex group","Derived","numeric",3,0
+"social_hou_21_security","Household receives social protection","HOU_21","numeric",2,0
+"strategic_hou_24_hh","Household reported any problem/shock","HOU_22/HOU_24 (0 = no problem)","numeric",2,0
+"affected_hh","Number of problems affecting the household (3 years)","HOU_22 (count of ticked problems, excluding no problem)","numeric",2,0
+"hou_01","Dwelling ownership","HOU_01","numeric",3,0
+"hou_04","Roof material","HOU_04","numeric",5,0
+"hou_05","Floor material","HOU_05","numeric",5,0
+"hou_07","Drinks boiled/bottled/filtered water","HOU_07","numeric",2,0
+"hou_09","Cooking fuel","HOU_09","numeric",6,0
+"hou_11","Occupation sector of household head","HOU_11","numeric",5,0
+"hou_12","Main source of household income","HOU_12","numeric",6,0
+"disability_score","Disability score","Derived from 7 functional-difficulty items","numeric",5,0
+"any_disability","Any disability","Derived (any difficulty)","numeric",2,0
+"hh_health_burden","Household health burden","Derived from household health-condition items (HCH)","numeric",16,0
+"any_injury_violence","Injury or violence at work","Derived from work-injury and workplace-violence items","numeric",2,0
+"cl_notcl","Child labour","Derived by BBS (ILO resolution definition)","categorical (2 levels)",2,0
+"pr_withdrawn_hou_20_school","Child withdrawn from school for debt","HOU_20","numeric",2,0
+"pr_covid19_hou_22_hh","COVID-19 reported as shock","HOU_22 code 19","numeric",2,0
